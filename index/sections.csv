@@ -1,0 +1,85 @@
+section,division,title,subtitle,header,unit_id,words,units,definitions,time_periods,mechanism_categories,amends,usc_refs
+1,,,,Short title; table of contents,BAAJA-Sec_1,730,3,0,0,categorical_exclusion; consultation; data_or_dashboard; funding_or_appropriation; judicial_review; lead_agency_coordination; leasing; permit_or_authorization; transmission_planning_or_siting; tribal_consultation,,
+1101,A,I,A,Purposes; procedure; savings provision,BAAJA-Sec_1101,196,15,0,0,,usc/42/4321,usc/42/4321
+1102,A,I,A,Definitions,BAAJA-Sec_1102,2866,145,30,2,categorical_exclusion; consultation; data_or_dashboard; environmental_review_document; funding_or_appropriation; historic_preservation_review; judicial_review; lead_agency_coordination; leasing; page_or_length_limit; permit_or_authorization; tribal_consultation,usc/42/4321,
+1103,A,I,A,Implementing procedures,BAAJA-Sec_1103,170,8,0,1,rulemaking_or_guidance,usc/42/4333,usc/42/4333
+1104,A,I,A,Cooperation of agencies; reports; availability of information; recommendations; international and national coordination of efforts,BAAJA-Sec_1104,193,14,0,0,consultation; data_or_dashboard; funding_or_appropriation; lead_agency_coordination,usc/42/4332,usc/42/4332
+1105,A,I,A,Procedure for determination of level of review,BAAJA-Sec_1105,453,24,0,0,categorical_exclusion; environmental_review_document; historic_preservation_review; lead_agency_coordination; rulemaking_or_guidance; tribal_consultation,usc/42/4336,usc/42/4336
+1106,A,I,A,Timely and unified Federal reviews,BAAJA-Sec_1106,4050,170,2,31,consultation; data_or_dashboard; deadline_enforcement; dispute_resolution_or_elevation; environmental_review_document; funding_or_appropriation; historic_preservation_review; judicial_review; lead_agency_coordination; permit_or_authorization; public_notice_or_comment; schedule_or_timetable; tribal_consultation,usc/42/4336a,usc/42/4336a
+1107,A,I,A,Programmatic environmental document,BAAJA-Sec_1107,33,2,0,1,,,
+1108,A,I,A,Use of categorical exclusions by other agencies,BAAJA-Sec_1108,305,15,0,2,categorical_exclusion; consultation; data_or_dashboard; funding_or_appropriation,usc/42/4336c,usc/42/4336c
+1109,A,I,A,Applications for authorizations,BAAJA-Sec_1109,444,25,0,2,categorical_exclusion; environmental_review_document; permit_or_authorization; tribal_consultation,usc/42/4336d,usc/42/4336d
+1110,A,I,A,Judicial review,BAAJA-Sec_1110,1146,54,1,3,environmental_review_document; judicial_review; permit_or_authorization; public_notice_or_comment; schedule_or_timetable; tribal_consultation,usc/42/4336d,usc/42/4336d
+1121,A,I,B,Council on Environmental Quality,BAAJA-Sec_1121,2345,133,4,6,categorical_exclusion; consultation; data_or_dashboard; funding_or_appropriation; lead_agency_coordination; permit_or_authorization; public_notice_or_comment; report_to_congress; rulemaking_or_guidance; schedule_or_timetable,usc/42/4347,
+1131,A,I,C,Definitions,BAAJA-Sec_1131,221,9,18,1,data_or_dashboard; environmental_review_document; lead_agency_coordination; permit_or_authorization; schedule_or_timetable,,
+1132,A,I,C,Environmental Review and Permitting Tracker,BAAJA-Sec_1132,603,26,1,3,data_or_dashboard; environmental_review_document; lead_agency_coordination; permit_or_authorization; schedule_or_timetable,,
+1133,A,I,C,Permitting Improvement Fund,BAAJA-Sec_1133,208,13,1,1,funding_or_appropriation; permit_or_authorization,,
+1134,A,I,C,Limitation on claims for FAST-41 covered projects,BAAJA-Sec_1134,79,5,0,2,judicial_review; permit_or_authorization,,
+1201,A,II,,Water quality criteria,BAAJA-Sec_1201,112,6,0,0,judicial_review; rulemaking_or_guidance,usc/33/1314,
+1202,A,II,,Clean Water Act permitting and State certification,BAAJA-Sec_1202,2570,101,4,8,consultation; data_or_dashboard; deadline_enforcement; funding_or_appropriation; judicial_review; permit_or_authorization; public_notice_or_comment; rulemaking_or_guidance; transmission_planning_or_siting; tribal_consultation; waiver_or_exemption,usc/33/1341,usc/33/1341
+1203,A,II,,Permit term for NPDES permits,BAAJA-Sec_1203,25,1,0,1,permit_or_authorization,,usc/33/1342
+1204,A,II,,Permits for dredged or fill material,BAAJA-Sec_1204,667,44,0,1,consultation; environmental_review_document; judicial_review; permit_or_authorization; rulemaking_or_guidance,usc/33/1344,
+1205,A,II,,Judicial review timeline clarity,BAAJA-Sec_1205,759,25,0,5,judicial_review; permit_or_authorization; public_notice_or_comment; schedule_or_timetable,usc/33/1344,usc/33/1344
+1301,A,III,,Definitions,BAAJA-Sec_1301,142,10,2,0,data_or_dashboard,usc/16/1532,usc/16/1532
+1302,A,III,,Timeline for Section 7 consultations,BAAJA-Sec_1302,325,17,0,4,consultation; permit_or_authorization,usc/16/1536,usc/16/1536
+1303,A,III,,Projects in the operational right-of-way,BAAJA-Sec_1303,90,2,0,0,categorical_exclusion; consultation; judicial_review; permit_or_authorization; waiver_or_exemption,usc/16/1536,usc/16/1536
+1304,A,III,,State assumption of consultation responsibilities,BAAJA-Sec_1304,2301,118,5,14,consultation; deadline_enforcement; funding_or_appropriation; judicial_review; permit_or_authorization; public_notice_or_comment; report_to_congress; rulemaking_or_guidance; waiver_or_exemption,usc/16/1536,usc/16/1536
+1305,A,III,,Judicial review,BAAJA-Sec_1305,273,11,1,1,consultation; data_or_dashboard; judicial_review,usc/16/1536,usc/16/1536
+1306,A,III,,Listing determinations,BAAJA-Sec_1306,73,2,0,0,data_or_dashboard,usc/16/1533,usc/16/1533
+1307,A,III,,Authorization of appropriations,BAAJA-Sec_1307,46,3,0,1,consultation; funding_or_appropriation; permit_or_authorization,,
+1308,A,III,,National Fish and Wildlife Foundation Coastal State Fund,BAAJA-Sec_1308,504,21,5,3,data_or_dashboard; funding_or_appropriation; judicial_review; permit_or_authorization,,
+1309,A,III,,State wildlife action plans,BAAJA-Sec_1309,318,17,0,3,consultation,usc/16/669c,
+1401,A,IV,,Maintaining Federal authorizations or permits for projects with non-Federal sponsors,BAAJA-Sec_1401,1590,54,2,2,consultation; dispute_resolution_or_elevation; environmental_review_document; funding_or_appropriation; judicial_review; permit_or_authorization; rulemaking_or_guidance,,
+1402,A,IV,,Ensuring fairness for specific types of covered projects,BAAJA-Sec_1402,2125,125,4,7,consultation; data_or_dashboard; dispute_resolution_or_elevation; environmental_review_document; funding_or_appropriation; judicial_review; permit_or_authorization; rulemaking_or_guidance; transmission_planning_or_siting,,
+1403,A,IV,,Avoiding unreasonable delays in permitting,BAAJA-Sec_1403,625,25,2,5,consultation; deadline_enforcement; environmental_review_document; funding_or_appropriation; judicial_review; permit_or_authorization; schedule_or_timetable,,
+1501,A,V,,Updating Hearing Procedures,BAAJA-Sec_1501,371,14,0,3,judicial_review; permit_or_authorization,usc/42/2239,
+1502,A,V,,Licensing of uranium enrichment facilities,BAAJA-Sec_1502,459,16,0,2,consultation; permit_or_authorization; rulemaking_or_guidance; tribal_consultation,usc/42/2243,
+1503,A,V,,Applicability of deadlines to certain nuclear facilities,BAAJA-Sec_1503,221,13,1,0,environmental_review_document; judicial_review; permit_or_authorization; rulemaking_or_guidance,usc/42/2215,usc/42/2215
+1504,A,V,,Compensation authority for career appointees,BAAJA-Sec_1504,399,24,1,0,judicial_review; permit_or_authorization,usc/42/2201b,
+1601,A,VI,,Wildfire emissions prevention,BAAJA-Sec_1601,1051,64,4,3,consultation; data_or_dashboard; funding_or_appropriation; public_notice_or_comment; rulemaking_or_guidance; tribal_consultation; waiver_or_exemption,usc/42/7619,
+1602,A,VI,,Brownfields revitalization,BAAJA-Sec_1602,1842,91,7,14,consultation; data_or_dashboard; funding_or_appropriation; lead_agency_coordination; permit_or_authorization; public_notice_or_comment; report_to_congress; rulemaking_or_guidance; tribal_consultation; waiver_or_exemption,usc/42/9604; usc/42/9628,
+2101,B,I,,Transmission permitting,BAAJA-Sec_2101,2416,101,7,3,consultation; cost_allocation_or_rates; funding_or_appropriation; judicial_review; lead_agency_coordination; leasing; permit_or_authorization; public_notice_or_comment; rulemaking_or_guidance; transmission_planning_or_siting; tribal_consultation; waiver_or_exemption,usc/16/824p; usc/16/824s,
+2102,B,I,,Reconductoring and other activities in existing rights-of-way,BAAJA-Sec_2102,613,44,6,0,categorical_exclusion; consultation; permit_or_authorization; waiver_or_exemption,usc/15/717f; usc/16/824p,
+2103,B,I,,Transmission planning,BAAJA-Sec_2103,1960,91,9,8,consultation; cost_allocation_or_rates; funding_or_appropriation; judicial_review; permit_or_authorization; public_notice_or_comment; rulemaking_or_guidance; transmission_planning_or_siting; tribal_consultation; waiver_or_exemption,usc/16/824,usc/16/824
+2104,B,I,,Improvements relating to local transmission planning and development,BAAJA-Sec_2104,894,43,6,5,cost_allocation_or_rates; funding_or_appropriation; judicial_review; lead_agency_coordination; public_notice_or_comment; rulemaking_or_guidance; transmission_planning_or_siting,usc/16/824,usc/16/824
+2105,B,I,,Prohibition of right of first refusal,BAAJA-Sec_2105,84,2,0,0,cost_allocation_or_rates; transmission_planning_or_siting,usc/16/824,usc/16/824
+2106,B,I,,Consolidated planning process,BAAJA-Sec_2106,421,25,1,4,funding_or_appropriation; transmission_planning_or_siting,usc/16/824,usc/16/824
+2107,B,I,,Ratepayer protection,BAAJA-Sec_2107,2212,102,18,2,cost_allocation_or_rates; data_or_dashboard; judicial_review; lead_agency_coordination; rulemaking_or_guidance; transmission_planning_or_siting,usc/16/824,
+2108,B,I,,Dispatchable energy systems market access,BAAJA-Sec_2108,2510,122,12,11,consultation; cost_allocation_or_rates; data_or_dashboard; funding_or_appropriation; judicial_review; permit_or_authorization; schedule_or_timetable; tribal_consultation,usc/16/796; usc/16/824,
+2109,B,I,,Grid-enhancing advanced transmission technologies,BAAJA-Sec_2109,693,35,4,1,consultation; rulemaking_or_guidance; schedule_or_timetable; transmission_planning_or_siting,usc/16/824,usc/16/824
+2110,B,I,,Expediting generator interconnection queues,BAAJA-Sec_2110,137,3,0,2,funding_or_appropriation; rulemaking_or_guidance,,
+2111,B,I,,Grid data access,BAAJA-Sec_2111,889,43,7,5,consultation; cost_allocation_or_rates; data_or_dashboard; public_notice_or_comment; waiver_or_exemption,usc/16/824,
+2112,B,I,,Power marketing administrations,BAAJA-Sec_2112,956,30,1,2,consultation; funding_or_appropriation; judicial_review; rulemaking_or_guidance; schedule_or_timetable; waiver_or_exemption,usc/16/824,usc/16/824
+2113,B,I,,FERC fee assessments,BAAJA-Sec_2113,147,4,1,1,funding_or_appropriation; report_to_congress,usc/16/825p,usc/16/825p
+2114,B,I,,Collection of data on computational load entities,BAAJA-Sec_2114,139,9,2,1,data_or_dashboard,,
+2115,B,I,,De novo review of civil penalties under the Natural Gas Act,BAAJA-Sec_2115,63,1,0,0,,,usc/15/717t-1; usc/16/823b
+2116,B,I,,Transmission Organization governance,BAAJA-Sec_2116,80,5,0,0,,usc/16/824d; usc/16/824e,
+2117,B,I,,Data Center Community Assistance Program,BAAJA-Sec_2117,747,50,4,2,data_or_dashboard; tribal_consultation,,
+2118,B,I,,Conforming amendments; savings provision,BAAJA-Sec_2118,139,9,0,0,,,
+2201,B,II,A,Accelerating claims,BAAJA-Sec_2201,811,40,5,4,environmental_review_document; judicial_review; leasing; permit_or_authorization; rulemaking_or_guidance; schedule_or_timetable,,
+2211,B,II,B,Permitting compliance on non-Federal land,BAAJA-Sec_2211,694,34,0,2,judicial_review; leasing; permit_or_authorization; rulemaking_or_guidance; tribal_consultation,usc/30/226,
+2212,B,II,B,Modification of Tribal leases and rights-of-way across Indian land,BAAJA-Sec_2212,1311,69,0,2,consultation; funding_or_appropriation; judicial_review; leasing; permit_or_authorization; public_notice_or_comment; rulemaking_or_guidance; tribal_consultation; waiver_or_exemption,usc/25/323; usc/25/324; usc/25/5131,
+2213,B,II,B,Accelerating renewable energy permitting,BAAJA-Sec_2213,812,34,2,8,categorical_exclusion; environmental_review_document; lead_agency_coordination; permit_or_authorization; rulemaking_or_guidance,usc/43/3002,
+2214,B,II,B,Electric grid projects,BAAJA-Sec_2214,195,6,1,1,categorical_exclusion; permit_or_authorization; rulemaking_or_guidance,,
+2215,B,II,B,Hardrock mining mill sites,BAAJA-Sec_2215,1681,107,15,0,funding_or_appropriation; judicial_review; leasing; permit_or_authorization; rulemaking_or_guidance,usc/16/552; usc/30/22; usc/30/351; usc/30/42,
+2221,B,II,C,Geothermal observation test projects,BAAJA-Sec_2221,899,54,8,4,categorical_exclusion; leasing; rulemaking_or_guidance,usc/30/1001,usc/30/1001
+2222,B,II,C,Geothermal royalties,BAAJA-Sec_2222,472,32,2,4,funding_or_appropriation; leasing,usc/30/1001,
+2223,B,II,C,Geothermal leasing reform,BAAJA-Sec_2223,345,19,0,4,leasing; permit_or_authorization,usc/30/1003,
+2224,B,II,C,Geothermal Ombudsman and Permitting Task Force,BAAJA-Sec_2224,766,47,4,2,consultation; dispute_resolution_or_elevation; funding_or_appropriation; lead_agency_coordination; leasing; permit_or_authorization; report_to_congress,,
+2225,B,II,C,No Federal permit required for geothermal activities on certain land,BAAJA-Sec_2225,421,20,0,2,leasing; permit_or_authorization; tribal_consultation,usc/30/1001,usc/30/1001
+2226,B,II,C,Effect of pending civil actions on processing applications relating to geothermal leasing,BAAJA-Sec_2226,240,5,1,1,consultation; judicial_review; leasing; permit_or_authorization; rulemaking_or_guidance,usc/30/1003,usc/30/1003
+2227,B,II,C,"Cost recovery from geothermal leasing, permitting, and inspections",BAAJA-Sec_2227,521,29,0,1,consultation; data_or_dashboard; funding_or_appropriation; leasing; permit_or_authorization; public_notice_or_comment; report_to_congress,usc/30/1005,
+2228,B,II,C,Publication of Gold Book for geothermal operations on Federal land,BAAJA-Sec_2228,335,17,0,3,consultation; funding_or_appropriation; leasing; rulemaking_or_guidance,,
+2229,B,II,C,NEPA review,BAAJA-Sec_2229,423,17,0,1,judicial_review; leasing; permit_or_authorization,usc/42/15942; usc/42/4321,usc/42/15942
+2231,B,II,D,Identifying and removing market barriers to hydropower,BAAJA-Sec_2231,308,23,1,1,consultation; leasing; public_notice_or_comment; report_to_congress; rulemaking_or_guidance,,
+2232,B,II,D,Certain conditions on issuance of licenses,BAAJA-Sec_2232,35,1,0,0,permit_or_authorization,,usc/16/797
+2233,B,II,D,Hydropower maintenance and temporary adjustments,BAAJA-Sec_2233,608,16,0,2,consultation; funding_or_appropriation; permit_or_authorization; public_notice_or_comment; rulemaking_or_guidance; schedule_or_timetable,,
+2234,B,II,D,Micro hydrokinetic energy projects,BAAJA-Sec_2234,631,26,1,8,categorical_exclusion; judicial_review; permit_or_authorization; report_to_congress; rulemaking_or_guidance; schedule_or_timetable,usc/16/792,usc/16/792
+2241,B,II,E,Federal Energy Regulatory Commission staffing,BAAJA-Sec_2241,473,25,1,1,funding_or_appropriation; judicial_review; rulemaking_or_guidance,usc/42/7171,usc/42/7171
+2242,B,II,E,Federal Energy Regulatory Commission personnel safety,BAAJA-Sec_2242,59,1,0,0,,,
+2251,B,II,F,Offshore energy,BAAJA-Sec_2251,236,10,0,0,consultation; judicial_review; permit_or_authorization,usc/43/1337,
+2252,B,II,F,Offshore energy transmission,BAAJA-Sec_2252,837,58,11,3,funding_or_appropriation; lead_agency_coordination; leasing; permit_or_authorization; rulemaking_or_guidance; transmission_planning_or_siting,pl/109/58,
+2261,B,II,G,Public announcement requirements for Department of Energy actions relating to certain nuclear facilities,BAAJA-Sec_2261,388,14,3,4,data_or_dashboard; permit_or_authorization; report_to_congress; rulemaking_or_guidance,,
+2301,B,III,,Historic preservation,BAAJA-Sec_2301,5558,245,12,27,consultation; data_or_dashboard; deadline_enforcement; funding_or_appropriation; historic_preservation_review; judicial_review; lead_agency_coordination; permit_or_authorization; public_notice_or_comment; rulemaking_or_guidance; schedule_or_timetable; tribal_consultation; waiver_or_exemption,usc-chapter/54/3027; usc/42/2140,
+2302,B,III,,Funding for the Historic Preservation Fund; grants for Tribal Historic Preservation officers; additional funding,BAAJA-Sec_2302,417,20,0,3,consultation; data_or_dashboard; funding_or_appropriation; historic_preservation_review; judicial_review; lead_agency_coordination; permit_or_authorization; tribal_consultation; waiver_or_exemption,usc-chapter/54/3027,
+3001,C,,,"Exclusion from gross income of any damages, other than punitive damages, received on account of sexual acts or sexual contact",BAAJA-Sec_3001,417,14,1,0,consultation,usc/26/104,

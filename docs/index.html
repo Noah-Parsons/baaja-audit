@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAAJA Deadline Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a public-interest register, exact and sober
+   IDEA a federal docket calendar: every statutory clock, dated, owned and sourced
+   PICTURE a month-by-month strip of dots, one per deadline, with today marked
+   COLOUR white ground, near-black ink, federal blue for rulemaking, teal, amber, red for overdue
+   TYPE Public Sans (the US government's own typeface) throughout
+   LAYOUT title and key figures across the top, chart full width, filtered list below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1720);--ink:light-dark(#1b1b1b,#eef1f4);--mute:light-dark(#5c5c5c,#a9b3bd);--rule:light-dark(#dfe1e2,#2b3642);--panel:light-dark(#f4f6f8,#16212c);--blue:light-dark(#005ea2,#5fa8e8);--teal:light-dark(#00838f,#4fc3cc);--gold:light-dark(#a8780f,#e5b13a);--grey:light-dark(#71767a,#8f979e);--red:light-dark(#d83933,#ff6b62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--rule)}
+.top h1{font-size:clamp(30px,4.2vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:800;text-wrap:balance;max-width:24ch}
+.lede{color:var(--mute);margin:0;max-width:68ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:0;margin-top:24px;border-top:2px solid var(--ink)}
+.figs div{padding:12px 16px 4px 0}
+.figs b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1.1;white-space:nowrap}
+.figs span{color:var(--mute);font-size:14px}
+</style>
+<header class="band top"><div class="wrap">
+  <h1 id="headline">BAAJA sets 53 dated obligations; the first falls due on 1 January 2027</h1>
+  <p class="lede">Every deadline, effective date and claims window that the Bipartisan American Affordability and Jobs Act of 2026 counts from its enactment on 3 December 2026, with the body responsible and the action the statute requires. Each entry links to its text in the enrolled bill.</p>
+  <div class="figs" id="figs"></div>
+</div></header>
+
+<style>
+.chartband{border-bottom:1px solid var(--rule)}
+.chartband h2{font-size:20px;margin:0 0 4px}
+.chartband p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.fig{position:relative;height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Public Sans",system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+</style>
+<section class="band chartband"><div class="wrap">
+  <h2 id="charttitle">When the clocks run out</h2>
+  <p>One dot per obligation, by the month it falls due. The two five-year reports (December 2031) sit at the right edge.</p>
+  <div class="fig"><svg id="chart" role="img" aria-label="Deadlines by month"></svg></div>
+  <div class="key" id="key"></div>
+</div></section>
+
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:8px}
+.controls label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+select,input{font:16px "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--grey);border-radius:4px;min-height:44px;padding:0 10px}
+input{width:min(320px,100%)}
+select:focus,input:focus,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button{font:600 15px "Public Sans",system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:4px;border:1px solid var(--grey);background:var(--panel);color:var(--ink);cursor:pointer}
+.count{font-size:14px;color:var(--mute);margin:6px 0 0}
+.day{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:0 24px;border-top:1px solid var(--rule);padding:18px 0}
+.date{font-weight:800;font-size:20px;line-height:1.2}
+.date small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.date.soon{color:var(--red)}
+.item{padding:0 0 14px}
+.item+.item{border-top:1px dashed var(--rule);padding-top:12px}
+.who{font-weight:600}
+.what{margin:2px 0 6px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.st{font-weight:600}
+.st.over{color:var(--red)}
+details{margin-top:6px;font-size:14px}
+summary{cursor:pointer;color:var(--blue);min-height:32px;display:inline-flex;align-items:center}
+details blockquote{margin:6px 0 0;padding:10px 14px;background:var(--panel);border-left:3px solid var(--grey);max-height:260px;overflow:auto}
+.empty{padding:28px 0;color:var(--mute)}
+@media(max-width:600px){.day{grid-template-columns:1fr}.date{margin-bottom:8px}}
+</style>
+<main class="band"><div class="wrap">
+  <div class="controls">
+    <label for="q">Search<input id="q" type="search" placeholder="FERC, categorical exclusion, 2108…"></label>
+    <label for="kind">Kind<select id="kind"><option value="">All kinds</option></select></label>
+    <label for="div">Division<select id="div"><option value="">Both divisions</option><option value="A">A: Environment and Public Works</option><option value="B">B: Energy and Natural Resources</option></select></label>
+    <label for="when">When<select id="when"><option value="">Any time</option><option value="past">Past due date</option><option value="90">Next 90 days</option><option value="365">Next 12 months</option></select></label>
+    <button id="reset" type="button">Reset</button>
+  </div>
+  <p class="count" id="count"></p>
+  <div id="list"><p class="empty">Loading deadlines…</p></div>
+</div></main>
+
+<style>
+footer{border-top:2px solid var(--ink);font-size:14px;color:var(--mute)}
+footer p{max-width:80ch;margin:0 0 8px}
+</style>
+<footer class="band"><div class="wrap">
+  <p><b>Method.</b> Built from the enrolled text of H.R. 2347 (GovInfo XML), parsed into units and searched for every period counted from the date of enactment; each row was then read against the statute by hand. Periods run from 3 December 2026, the day of enactment excluded. Status is recorded only from a public source, linked on the row; a deadline marked past due has not yet been checked.</p>
+  <p><b>Source.</b> <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xml/BILLS-119hr2347enr.xml">H.R. 2347 enrolled bill, GovInfo</a>. Data: <a href="deadlines.csv">deadlines.csv</a>, <a href="deadlines.json">deadlines.json</a>. Independent work by Noah Parsons; not affiliated with any agency or organisation.</p>
+</div></footer>
+
+<script>
+{
+const COL={"rulemaking":"--blue","agency action":"--ink","filing by regulated entities":"--teal","report to Congress":"--gold","effective date":"--grey","claims window opens":"--grey"};
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const days=d=>Math.round((d-today)/864e5);
+const fmt=d=>`${d.getDate()} ${MONL[d.getMonth()]} ${d.getFullYear()}`;
+const fmtS=d=>`${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`;
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let D=[];
+const $=id=>document.getElementById(id);
+
+function figs(){
+  const fut=D.filter(r=>pd(r.due_date)>=today);
+  const next=fut[0];
+  const in6=D.filter(r=>{const n=days(pd(r.due_date));return n>=0&&n<=183}).length;
+  const ferc=D.filter(r=>/FERC/.test(r.responsible)).length;
+  const past=D.filter(r=>pd(r.due_date)<today&&r.status!=="met").length;
+  const cells=[[D.length,"dated obligations"],[next?fmtS(pd(next.due_date)):"—","next due date"],[in6,"due in the next 6 months"],[ferc,"involve FERC"],[past,"past due, not confirmed met"]];
+  $("figs").innerHTML=cells.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  if(next) $("headline").textContent=`BAAJA sets ${D.length} dated obligations; the next falls due on ${fmt(pd(next.due_date))}`;
+}
+
+function key(){
+  const kinds=[...new Set(D.map(r=>r.kind))];
+  $("key").innerHTML=kinds.map(k=>`<span><i style="background:var(${COL[k]})"></i>${esc(k)}</span>`).join("");
+  $("kind").innerHTML='<option value="">All kinds</option>'+kinds.map(k=>`<option>${esc(k)}</option>`).join("");
+}
+
+const s=$("chart");
+function draw(){
+  const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const months=[];for(let y=2026,m=11;y<2029||(y===2029&&m===0);){months.push([y,m]);m++;if(m>11){m=0;y++}}
+  const L=8,R=W<520?36:56,T=24,B=34;
+  const gap=W<520?18:30;
+  const cw=(W-L-R-gap)/months.length;
+  const tailX=W-R+gap/2;
+  const r=Math.max(3,Math.min(cw*0.36,8));
+  const step=r*2+2;
+  const byM=new Map();
+  for(const d of D){const t=pd(d.due_date);const k=t.getFullYear()>2028?"tail":`${t.getFullYear()}-${t.getMonth()}`;(byM.get(k)||byM.set(k,[]).get(k)).push(d)}
+  const max=Math.max(...[...byM.values()].map(v=>v.length));
+  const st=Math.min(step,(H-T-B)/max);
+  let o=`<line x1="${L}" x2="${W-R+gap}" y1="${H-B}" y2="${H-B}" stroke="var(--ink)" stroke-width="1.5"/>`;
+  months.forEach(([y,m],i)=>{
+    const x=L+i*cw+cw/2;
+    const every=W<520?6:3;
+    if(m%every===2||i===0){o+=`<line x1="${x}" x2="${x}" y1="${H-B}" y2="${H-B+5}" stroke="var(--ink)"/><text x="${x}" y="${H-B+20}" text-anchor="middle">${MON[m]}${m===0||i===0?" "+String(y).slice(2):""}</text>`}
+    const list=byM.get(`${y}-${m}`)||[];
+    list.forEach((d,j)=>{o+=`<circle cx="${x}" cy="${H-B-st/2-j*st}" r="${Math.min(r,st/2-0.5)}" fill="var(${COL[d.kind]})"><title>${esc(d.due_date+": "+d.responsible+" — "+d.action)}</title></circle>`});
+    if(list.length>=8)o+=`<text x="${x}" y="${H-B-list.length*st-6}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${list.length}</text>`;
+  });
+  const tail=byM.get("tail")||[];
+  o+=`<text x="${tailX}" y="${H-B+20}" text-anchor="middle">2031</text><line x1="${tailX-gap/2-2}" x2="${tailX-gap/2+4}" y1="${H-B-6}" y2="${H-B+6}" stroke="var(--ink)"/>`;
+  tail.forEach((d,j)=>{o+=`<circle cx="${tailX}" cy="${H-B-st/2-j*st}" r="${Math.min(r,st/2-0.5)}" fill="var(${COL[d.kind]})"><title>${esc(d.due_date+": "+d.responsible)}</title></circle>`});
+  const ti=months.findIndex(([y,m])=>y===today.getFullYear()&&m===today.getMonth());
+  if(ti>=0){const x=L+ti*cw+cw*(today.getDate()/31);o+=`<line x1="${x}" x2="${x}" y1="${T-8}" y2="${H-B}" stroke="var(--red)" stroke-dasharray="3 3"/><text x="${x+6}" y="${T}" style="fill:var(--red)">today</text>`}
+  s.innerHTML=o;
+}
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+function status(r){
+  const n=days(pd(r.due_date));
+  if(r.status&&r.status!=="not yet due")return[`Status: ${r.status}${r.status_date?" ("+r.status_date+")":""}`,r.status==="missed"?"over":""];
+  if(n<0)return[`Past due by ${-n} day${n===-1?"":"s"}; not yet checked`,"over"];
+  if(n===0)return["Due today",""];
+  return[`Due in ${n} day${n===1?"":"s"}`,""];
+}
+
+function render(){
+  const q=$("q").value.trim().toLowerCase(),k=$("kind").value,dv=$("div").value,w=$("when").value;
+  const rows=D.filter(r=>{
+    if(k&&r.kind!==k)return false;
+    if(dv&&r.division!==dv)return false;
+    const n=days(pd(r.due_date));
+    if(w==="past"&&n>=0)return false;
+    if((w==="90"||w==="365")&&(n<0||n>+w))return false;
+    if(q&&!(r.responsible+" "+r.action+" "+r.kind+" "+r.baaja_section+" "+r.section_heading+" "+r.provision_in_amended_law+" "+r.citation).toLowerCase().includes(q))return false;
+    return true});
+  $("count").textContent=`Showing ${rows.length} of ${D.length}`;
+  if(!rows.length){$("list").innerHTML='<p class="empty">Nothing matches these filters.</p>';return}
+  const g=new Map();for(const r of rows)(g.get(r.due_date)||g.set(r.due_date,[]).get(r.due_date)).push(r);
+  $("list").innerHTML=[...g].map(([d,rs])=>{
+    const t=pd(d),n=days(t);
+    return `<section class="day"><div class="date${n>=0&&n<=30?" soon":""}">${esc(fmt(t))}<small>${esc(rs[0].period)}</small></div><div>${rs.map(r=>{
+      const[sx,sc]=status(r);
+      return `<article class="item" id="${esc(r.id)}"><div class="who">${esc(r.responsible)}</div><p class="what">${esc(r.action)}</p>
+      <div class="meta"><span class="chip"><i style="background:var(${COL[r.kind]})"></i>${esc(r.kind)}</span><span>BAAJA s. ${esc(r.baaja_section)}, ${esc(r.section_heading)}</span>${r.provision_in_amended_law?`<span>${esc(r.provision_in_amended_law)}</span>`:""}${r.recurrence?`<span>Then ${esc(r.recurrence)}</span>`:""}<span class="st ${sc}">${esc(sx)}</span>${r.evidence_url?`<a href="${esc(r.evidence_url)}">evidence</a>`:""}</div>
+      <details><summary>Statutory text (${esc(r.citation)})</summary><blockquote>${esc(r.statutory_text)}</blockquote></details></article>`}).join("")}</div></section>`}).join("");
+}
+
+for(const id of ["q","kind","div","when"])$(id).addEventListener("input",render);
+$("reset").addEventListener("click",()=>{for(const id of ["q","kind","div","when"])$(id).value="";render()});
+
+fetch("deadlines.json").then(r=>r.json()).then(j=>{D=j.deadlines;figs();key();render();draw()}).catch(()=>{$("list").innerHTML='<p class="empty">The deadline data could not be loaded. It is also available as deadlines.csv.</p>'});
+}
+</script>
+</body>
+</html>
