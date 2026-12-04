@@ -61,8 +61,6 @@ example `DL-1108-1,met,2027-01-02,https://...,CEQ notice published`, then rebuil
 `build_tracker.py`. A status is recorded only with a public source. Row IDs are stable as long
 as the order of `ROWS` in `build_tracker.py` is not changed; add new rows at the end.
 
-To publish the tracker, enable GitHub Pages for the repository from the `main` branch, `/docs` folder.
-
 ## Licence
 
 Code: MIT. Derived data in `index/`, `docs/`, `crosswalk/` and `results/`: CC BY 4.0. PUDL data
