@@ -1,5 +1,7 @@
 # BAAJA audit
 
+[![DOI](https://zenodo.org/badge/github/1482807290.svg)](https://doi.org/10.5281/zenodo.24805554)
+
 An independent, provision-by-provision audit of the Bipartisan American Affordability
 and Jobs Act of 2026 (H.R. 2347, 119th Congress; introduced as S. 5653), signed into
 law on 3 December 2026.
