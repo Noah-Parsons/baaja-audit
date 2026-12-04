@@ -1,0 +1,51 @@
+report_year,utility_id_pudl,utility_name_ferc1,start_point,end_point,operating_voltage_kv,transmission_line_length_miles,record_id
+1994,17579,WEST PENN POWER COMPANY,Harrison,Wylie Ridge,500.0,51.13,f1_xmssn_line_1994_12_188_0_6
+2022,240,Oncor Electric Delivery Company LLC,NACOGDOCHES SOUTHEAST,"MT. ENTERPRISE SW, 3252",345.0,30.47,transmission_line_statistics_422_2022_c001486_nacogdoches_southeast__mt_enterprise_sw_3252_st_795_acsr_drake
+2023,106,"Entergy Arkansas, Inc.",ELDORADO,UNION POWER 500 LN 2 - [1609],500.0,0.31,transmission_line_statistics_422_2023_c008998_eldorado_union_power_500_ln_2__1609_steel_tower_954_acsr
+2016,17494,Central Maine Power Company,Orrington (3023),Albion Road,345.0,46.64,f1_xmssn_line_2016_12_23_1_2
+2022,273,Public Service Company of New Hampshire,Deerfield S/S,Newington,345.0,0.5,transmission_line_statistics_422_2022_c001017_deerfield_ssnewingtondclt21113_acsr
+1994,17571,TXU Electric Company,MT ENTERPRISE TAP,SE NACOGDOCHES,345.0,31.73,f1_xmssn_line_1994_12_173_1_34
+2011,274,Public Service Company of New Mexico,West Mesa,4 Corners #1,345.0,153.88,f1_xmssn_line_2011_12_147_0_25
+2008,57,Central Illinois Public Service Company,  Coffeen North,  Ramsey East,345.0,22.03,f1_xmssn_line_2008_12_21_8_1
+1999,236,Ohio Valley Electric Corporation,Kyger Creek,X-533(DOE),345.0,49.1,f1_xmssn_line_1999_12_128_0_8
+2023,265,PPL Electric Utilities Corporation,Alburtis,Hosensack #5027,500.0,0.57,transmission_line_statistics_422_2023_c001230_alburtis_hosensack_5027_steel_pole_2493_a_057
+2017,240,Oncor Electric Delivery Company LLC,TONKAWA SWITCH,SCURRY COUNTY SOUTH,345.0,15.32,f1_xmssn_line_2017_12_282_4_25
+2021,27,American Transmission Company LLC,Rocky Run,Gardner Park,345.0,0.06,transmission_line_statistics_422_2021_c010474_v308c
+2020,3514,tri-state generation and transmission association (pudl determined),Ojo,Taos,345.0,37.53,f1_xmssn_line_2020_12_529_1_8
+2023,240,Oncor Electric Delivery Company LLC,ROYSE SWITCH,"SHAMBURGER SWITCH, 4730",345.0,71.71,transmission_line_statistics_422_2023_c001486_royse_switch_shamburger_switch_4730_st_795_acsr_drake
+2016,240,Oncor Electric Delivery Company LLC,ANNA SWITCH, COLLIN SWITCH 345,345.0,13.05,f1_xmssn_line_2016_12_282_0_3
+1997,363,Wisconsin Electric Power Company,GRANVILLE SS,PT. BEACH SS,345.0,54.0,f1_xmssn_line_1997_12_193_0_3
+2005,27,American Transmission Company LLC,North Appleton,Fitzgerald,345.0,37.37,f1_xmssn_line_2005_12_275_0_28
+1995,213,New York State Electric & Gas Corporation,Oakdale Sub.,Lapeer Sw. Sta.,345.0,21.73,f1_xmssn_line_1995_12_115_22_17
+1997,70,"Cleveland Electric Illuminating Company, The",Eastlake Tap,Juniper,345.0,35.34,f1_xmssn_line_1997_12_30_0_14
+2013,359,"Westar Energy, Inc.",02 Swissvale Sub,Stillwell KPL-KCPL Tie,345.0,18.53,f1_xmssn_line_2013_12_191_0_5
+2009,17485,"American Transmission Systems, Incorporated",Highland,Shenango (PA),345.0,4.28,f1_xmssn_line_2009_12_258_1_4
+2003,17494,Central Maine Power Company,Hampshire Border,345 KV S/S,345.0,30.6,f1_xmssn_line_2003_12_23_0_14
+2008,17499,Commonwealth Edison Company,17723 STATE LINE,TAYLOR,345.0,0.13,f1_xmssn_line_2008_12_32_7_7
+2017,17499,Commonwealth Edison Company,2311 COLLINS,DRESDEN,345.0,0.49,f1_xmssn_line_2017_12_32_3_22
+1994,17579,WEST PENN POWER COMPANY,Yukon,Keystone,500.0,39.26,f1_xmssn_line_1994_12_188_0_11
+2013,276,Public Service Electric and Gas Company,,,500.0,9.13,f1_xmssn_line_2013_12_149_1_10
+2007,334,UNION ELECTRIC COMPANY,Loose Creek,Franks,345.0,37.3,f1_xmssn_line_2007_12_177_6_8
+2008,17504,Duquesne Light Company,Arsenal,Highland,345.0,3.89,f1_xmssn_line_2008_12_46_2_32
+2013,295,Southern California Edison Company,El Dorado,Lugo (CA),500.0,150.67,f1_xmssn_line_2013_12_161_0_11
+2011,17499,Commonwealth Edison Company,16704 PLANO,ELECTRIC JUNCTION,345.0,0.08,f1_xmssn_line_2011_12_32_6_30
+2020,3514,tri-state generation and transmission association (pudl determined),Hesperus,Hwy 160,345.0,13.05,f1_xmssn_line_2020_12_529_1_28
+2019,17547,Niagara Mohawk Power Corporation,Leeds,Athens,345.0,0.49,f1_xmssn_line_2019_12_117_0_31
+2002,274,Public Service Company of New Mexico,McKinley,Springerville (7),345.0,96.0,f1_xmssn_line_2002_12_147_0_33
+2007,191,MONONGAHELA POWER COMPANY,GREENLAND GAP,MEADOW BROOK,500.0,31.16,f1_xmssn_line_2007_12_101_3_10
+2018,185,MidAmerican Energy Company,Booneville,MO State Line,345.0,95.95,f1_xmssn_line_2018_12_210_0_2
+1997,246,PacifiCorp,"Terminal Substation, UT","Ninety South Sub., Utah",345.0,15.03,f1_xmssn_line_1997_12_134_0_15
+2003,92,"Duke Energy Indiana, Inc.","""","""",345.0,11.4,f1_xmssn_line_2003_12_144_5_30
+1995,234,Ohio Edison Company,W.H. Sammis,Star,345.0,1.87,f1_xmssn_line_1995_12_126_0_32
+1994,17502,Delmarva Power & Light Company,500 KV Lines,,500.0,15.8,f1_xmssn_line_1994_12_43_0_3
+2023,75,"Connecticut Light and Power Company, The",Millstone Station,Manchester S/S,345.0,40.92,transmission_line_statistics_422_2023_c001016_millstone_stationmanchester_ssschf21272_acsr
+2008,17499,Commonwealth Edison Company,0627 BYRON,LEE COUNTY E.C.,345.0,0.26,f1_xmssn_line_2008_12_32_1_35
+2025,17494,Central Maine Power Company,Surowiec (c),Maine Yankee (375),345.0,4.6,transmission_line_statistics_422_2025_c000615_surowiec_c_maine_yankee_375_stl_towers__oh_900_acsr
+1996,17498,Columbus Southern Power Company,Stuart,Foster,345.0,0.59,f1_xmssn_line_1996_12_31_0_28
+1996,162,Kentucky Power Company,"Hanging Rock, OH","Jefferson, IN",765.0,154.74,f1_xmssn_line_1996_12_81_0_7
+2001,109,"entergy mississippi, llc",Grand Gulf,BWSES,500.0,21.46,f1_xmssn_line_2001_12_100_0_9
+2022,17485,"American Transmission Systems, Incorporated",MANSFIELD,HOYTDALE,345.0,14.17,transmission_line_statistics_422_2022_c000319_mansfield_hoytdale_twr_4
+2016,17499,Commonwealth Edison Company,2223 ZION,ZION E.C.,345.0,0.15,f1_xmssn_line_2016_12_32_3_13
+2019,144,Indiana Michigan Power Company,6120 COOK,PALISADES,345.0,0.21,f1_xmssn_line_2019_12_73_5_16
+2024,334,UNION ELECTRIC COMPANY,LUTESVILLE,NEW CAPE 345kV,345.0,1.25,transmission_line_statistics_422_2024_c000744_lutesville_new_cape_345kv_steel_pole_954_kcmil_acss
+2019,349,VIRGINIA ELECTRIC AND POWER COMPANY,SURRY,SUFFOLK (531),500.0,0.07,f1_xmssn_line_2019_12_186_0_13
