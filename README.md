@@ -1,5 +1,7 @@
 # BAAJA audit
 
+[![DOI](https://zenodo.org/badge/github/1482807290.svg)](https://doi.org/10.5281/zenodo.24805554)
+
 An independent, provision-by-provision audit of the Bipartisan American Affordability
 and Jobs Act of 2026 (H.R. 2347, 119th Congress; introduced as S. 5653), signed into
 law on 3 December 2026.
@@ -61,8 +63,6 @@ Record a status in `docs/status.csv` (`id`, `status`, `date`, `evidence_url`, `n
 example `DL-1108-1,met,2027-01-02,https://...,CEQ notice published`, then rebuild with
 `build_tracker.py`. A status is recorded only with a public source. Row IDs are stable as long
 as the order of `ROWS` in `build_tracker.py` is not changed; add new rows at the end.
-
-To publish the tracker, enable GitHub Pages for the repository from the `main` branch, `/docs` folder.
 
 ## Licence
 
