@@ -1,0 +1,44 @@
+{
+ "window": [
+  "2023-06-03",
+  "2026-12-02"
+ ],
+ "query_counts": {
+  "\"adoption of categorical exclusion\"": 14,
+  "\"adopt categorical exclusion\"": 0,
+  "\"categorical exclusion\" \"section 109\"": 77
+ },
+ "documents_found": 77,
+ "adoption_notices": 42,
+ "by_year": {
+  "2023": 5,
+  "2024": 22,
+  "2025": 6,
+  "2026": 9
+ },
+ "distinct_adopting_agencies": 21,
+ "by_agency": {
+  "Office of the Secretary": 8,
+  "Homeland Security Department": 5,
+  "Environmental Protection Agency": 5,
+  "Export-Import Bank": 3,
+  "Forest Service": 3,
+  "National Aeronautics and Space Administration": 2,
+  "Air Force Department": 2,
+  "National Institute of Standards and Technology": 1,
+  "National Telecommunications and Information Administration": 1,
+  "General Services Administration": 1,
+  "Pipeline and Hazardous Materials Safety Administration": 1,
+  "Energy Department": 1,
+  "Rural Business-Cooperative Service": 1,
+  "Housing and Urban Development Department": 1,
+  "International Boundary and Water Commission, United States and Mexico": 1,
+  "Northern Border Regional Commission": 1,
+  "Tennessee Valley Authority": 1,
+  "Great Lakes St. Lawrence Seaway Development Corporation": 1,
+  "Federal Aviation Administration": 1,
+  "Army Department": 1,
+  "Advisory Council on Historic Preservation": 1
+ },
+ "retrieved": "2026-12-10"
+}

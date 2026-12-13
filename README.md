@@ -20,14 +20,14 @@ The audit has three parts:
 
 The audit tests the Act's factual premises. It does not recommend for or against the law.
 
-## Status (as of 3 December 2026)
+## Status (as of 10 December 2026)
 
 | part | state |
 |---|---|
 | Index | complete: 84 sections, 3,189 units, 241 definitions, 267 time periods |
 | Tracker | complete: 53 dated obligations, the first due 1 January 2027 |
-| Crosswalk | Division B, Title I (transmission, ss. 2101–2118): 21 rows, 6 testable, 9 baseline only, 6 untestable |
-| Tests run | CW-B1-17 (EIA-861 has no data-centre field): counts for the claim. CW-B1-05 (345 kV+ line-miles): inconclusive, summary rows in FERC schedule 422. CW-B1-05a (re-run with summary rows removed; not blind): counts for the claim |
+| Crosswalk | Division B, Title I (transmission, ss. 2101–2118): 21 rows. Division A, Title I (NEPA, ss. 1101–1134): 17 rows, 7 testable, 4 baseline only, 6 untestable |
+| Tests run | CW-B1-17 (EIA-861 has no data-centre field): counts for the claim. CW-B1-05 (345 kV+ line-miles): inconclusive, summary rows in FERC schedule 422. CW-B1-05a (re-run with summary rows removed; not blind): counts for the claim. CW-A1-09 (categorical-exclusion adoptions, descriptive baseline): 42 notices since June 2023 |
 
 ## Layout
 
@@ -52,6 +52,7 @@ pip install -r requirements.txt
 python pipelines/cw_b1_17_eia861_schema.py data/v2026.11.0 results
 python pipelines/cw_b1_05_hv_line_miles.py data/v2026.11.0 results
 python pipelines/cw_b1_05a_hv_line_miles.py data/v2026.11.0 results
+python -I pipelines/cw_a1_09_ce_adoptions.py results
 ```
 
 The index and tracker need only the Python standard library. The pipelines download the

@@ -32,6 +32,8 @@ the pre-registration.
 ## Files
 
 - `transmission.csv`: Division B, Title I (ss. 2101–2118), 21 rows.
+- `nepa.csv`: Division A, Title I (ss. 1101–1134), 17 rows. Rows using the EPA EIS database or the
+  Federal Permitting Dashboard need a manual export from those sites (both block automated access).
 
 Provisions marked `testable = no` stay in the crosswalk with the reason, so the
 monograph accounts for every provision.
