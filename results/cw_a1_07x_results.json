@@ -1,0 +1,341 @@
+{
+ "status": "exploratory, not pre-registered",
+ "retrieved": "2026-12-19",
+ "primary_notices": 734,
+ "excluded_by_title": 138,
+ "kept": 596,
+ "sources": {
+  "none": 78,
+  "api": 373,
+  "text_date": 109,
+  "text_day_count": 36
+ },
+ "still_missing": 78,
+ "share_still_missing": 0.1309,
+ "all_with_period": {
+  "n": 518,
+  "under 30": 0.1448,
+  "30-44": 0.5579,
+  "45-60": 0.2394,
+  "61-75": 0.0405,
+  "over 75": 0.0174,
+  "median": 31.0
+ },
+ "api_dates_only": {
+  "n": 373,
+  "under 30": 0.0563,
+  "30-44": 0.63,
+  "45-60": 0.2493,
+  "61-75": 0.0402,
+  "over 75": 0.0241,
+  "median": 31
+ },
+ "recovered_only": {
+  "n": 145,
+  "under 30": 0.3724,
+  "30-44": 0.3724,
+  "45-60": 0.2138,
+  "61-75": 0.0414,
+  "over 75": 0.0,
+  "median": 30
+ },
+ "validation": {
+  "tuning_sample": {
+   "n": 60,
+   "exact": 60,
+   "same_band": 60,
+   "not_extracted": 0,
+   "errors": []
+  },
+  "holdout_sample": {
+   "n": 60,
+   "exact": 55,
+   "same_band": 56,
+   "not_extracted": 1,
+   "errors": [
+    {
+     "document_number": "2022-03537",
+     "api": 60,
+     "extracted": 24,
+     "method": "date"
+    },
+    {
+     "document_number": "2022-22938",
+     "api": 45,
+     "extracted": 90,
+     "method": "day_count"
+    },
+    {
+     "document_number": "2020-03809",
+     "api": 30,
+     "extracted": null
+    },
+    {
+     "document_number": "2018-00520",
+     "api": 62,
+     "extracted": 60,
+     "method": "day_count"
+    },
+    {
+     "document_number": "2022-05623",
+     "api": 32,
+     "extracted": 30,
+     "method": "day_count"
+    }
+   ]
+  }
+ },
+ "by_year": {
+  "2016": {
+   "n": 45,
+   "under 30": 0.1778,
+   "30-44": 0.5333,
+   "45-60": 0.2222,
+   "61-75": 0.0444,
+   "over 75": 0.0222,
+   "median": 31
+  },
+  "2017": {
+   "n": 38,
+   "under 30": 0.1316,
+   "30-44": 0.4737,
+   "45-60": 0.2895,
+   "61-75": 0.1053,
+   "over 75": 0.0,
+   "median": 33.5
+  },
+  "2018": {
+   "n": 40,
+   "under 30": 0.1,
+   "30-44": 0.45,
+   "45-60": 0.35,
+   "61-75": 0.05,
+   "over 75": 0.05,
+   "median": 32.0
+  },
+  "2019": {
+   "n": 39,
+   "under 30": 0.1795,
+   "30-44": 0.5897,
+   "45-60": 0.2051,
+   "61-75": 0.0,
+   "over 75": 0.0256,
+   "median": 31
+  },
+  "2020": {
+   "n": 28,
+   "under 30": 0.1071,
+   "30-44": 0.6429,
+   "45-60": 0.2143,
+   "61-75": 0.0,
+   "over 75": 0.0357,
+   "median": 31.0
+  },
+  "2021": {
+   "n": 52,
+   "under 30": 0.25,
+   "30-44": 0.6346,
+   "45-60": 0.0577,
+   "61-75": 0.0385,
+   "over 75": 0.0192,
+   "median": 30.0
+  },
+  "2022": {
+   "n": 80,
+   "under 30": 0.2125,
+   "30-44": 0.4875,
+   "45-60": 0.25,
+   "61-75": 0.05,
+   "over 75": 0.0,
+   "median": 31.0
+  },
+  "2023": {
+   "n": 72,
+   "under 30": 0.0417,
+   "30-44": 0.5694,
+   "45-60": 0.3472,
+   "61-75": 0.0417,
+   "over 75": 0.0,
+   "median": 32.0
+  },
+  "2024": {
+   "n": 56,
+   "under 30": 0.0357,
+   "30-44": 0.625,
+   "45-60": 0.25,
+   "61-75": 0.0714,
+   "over 75": 0.0179,
+   "median": 30.5
+  },
+  "2025": {
+   "n": 36,
+   "under 30": 0.1389,
+   "30-44": 0.5556,
+   "45-60": 0.2778,
+   "61-75": 0.0,
+   "over 75": 0.0278,
+   "median": 31.0
+  },
+  "2026": {
+   "n": 32,
+   "under 30": 0.25,
+   "30-44": 0.625,
+   "45-60": 0.0938,
+   "61-75": 0.0,
+   "over 75": 0.0312,
+   "median": 30.0
+  }
+ },
+ "by_agency_top15": {
+  "Land Management Bureau": {
+   "notices": 108,
+   "n": 103,
+   "under 30": 0.0097,
+   "30-44": 0.6214,
+   "45-60": 0.301,
+   "61-75": 0.0388,
+   "over 75": 0.0291,
+   "median": 32
+  },
+  "Federal Energy Regulatory Commission": {
+   "notices": 68,
+   "n": 54,
+   "under 30": 0.9074,
+   "30-44": 0.0185,
+   "45-60": 0.0741,
+   "61-75": 0.0,
+   "over 75": 0.0,
+   "median": 24.5
+  },
+  "Engineers Corps": {
+   "notices": 48,
+   "n": 34,
+   "under 30": 0.0294,
+   "30-44": 0.7353,
+   "45-60": 0.1471,
+   "61-75": 0.0588,
+   "over 75": 0.0294,
+   "median": 31.0
+  },
+  "Air Force Department": {
+   "notices": 44,
+   "n": 35,
+   "under 30": 0.0571,
+   "30-44": 0.6857,
+   "45-60": 0.2571,
+   "61-75": 0.0,
+   "over 75": 0.0,
+   "median": 30
+  },
+  "Federal Highway Administration": {
+   "notices": 38,
+   "n": 31,
+   "under 30": 0.0968,
+   "30-44": 0.7097,
+   "45-60": 0.129,
+   "61-75": 0.0,
+   "over 75": 0.0645,
+   "median": 31
+  },
+  "Natural Resources Conservation Service": {
+   "notices": 30,
+   "n": 29,
+   "under 30": 0.0,
+   "30-44": 0.7241,
+   "45-60": 0.2759,
+   "61-75": 0.0,
+   "over 75": 0.0,
+   "median": 31
+  },
+  "National Oceanic and Atmospheric Administration": {
+   "notices": 29,
+   "n": 28,
+   "under 30": 0.0357,
+   "30-44": 0.3929,
+   "45-60": 0.3214,
+   "61-75": 0.2143,
+   "over 75": 0.0357,
+   "median": 45.0
+  },
+  "Nuclear Regulatory Commission": {
+   "notices": 26,
+   "n": 26,
+   "under 30": 0.0769,
+   "30-44": 0.7308,
+   "45-60": 0.1154,
+   "61-75": 0.0385,
+   "over 75": 0.0385,
+   "median": 31.0
+  },
+  "Ocean Energy Management Bureau": {
+   "notices": 23,
+   "n": 22,
+   "under 30": 0.0909,
+   "30-44": 0.7273,
+   "45-60": 0.1364,
+   "61-75": 0.0455,
+   "over 75": 0.0,
+   "median": 31.0
+  },
+  "Reclamation Bureau": {
+   "notices": 20,
+   "n": 17,
+   "under 30": 0.0,
+   "30-44": 0.8235,
+   "45-60": 0.1176,
+   "61-75": 0.0,
+   "over 75": 0.0588,
+   "median": 31
+  },
+  "Fish and Wildlife Service": {
+   "notices": 17,
+   "n": 17,
+   "under 30": 0.0,
+   "30-44": 0.6471,
+   "45-60": 0.2941,
+   "61-75": 0.0588,
+   "over 75": 0.0,
+   "median": 32
+  },
+  "General Services Administration": {
+   "notices": 17,
+   "n": 15,
+   "under 30": 0.1333,
+   "30-44": 0.6,
+   "45-60": 0.2,
+   "61-75": 0.0667,
+   "over 75": 0.0,
+   "median": 39
+  },
+  "Indian Affairs Bureau": {
+   "notices": 12,
+   "n": 8,
+   "under 30": 0.25,
+   "30-44": 0.75,
+   "45-60": 0.0,
+   "61-75": 0.0,
+   "over 75": 0.0,
+   "median": 30.0
+  },
+  "Federal Aviation Administration": {
+   "notices": 11,
+   "n": 8,
+   "under 30": 0.25,
+   "30-44": 0.0,
+   "45-60": 0.75,
+   "61-75": 0.0,
+   "over 75": 0.0,
+   "median": 45.0
+  },
+  "Energy Department": {
+   "notices": 11,
+   "n": 10,
+   "under 30": 0.0,
+   "30-44": 0.2,
+   "45-60": 0.4,
+   "61-75": 0.4,
+   "over 75": 0.0,
+   "median": 45.0
+  }
+ }
+}
